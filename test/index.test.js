@@ -1,4 +1,4 @@
-const { division } = require('../index');
+import { division } from "../Division.js";
 
 test('division of numbers', () => {
   expect(division(6, 3)).toBe(2);
